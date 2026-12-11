@@ -1,0 +1,14 @@
+{
+  "name": "JDA Content Intake",
+  "slug": "jda-content-intake",
+  "version": "0.0.0",
+  "requires": "6.4",
+  "requires_php": "8.2",
+  "tested": "6.7",
+  "download_url": "",
+  "homepage": "https://github.com/JDA-Worldwide/jda-content-intake-dist",
+  "sections": {
+    "description": "Editorial content intake workspace. Placeholder until the first CI release publishes a real version.",
+    "changelog": "See Releases."
+  }
+}
