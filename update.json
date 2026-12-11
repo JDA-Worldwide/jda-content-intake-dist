@@ -1,14 +1,14 @@
 {
   "name": "JDA Content Intake",
   "slug": "jda-content-intake",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "requires": "6.4",
   "requires_php": "8.2",
   "tested": "6.7",
-  "download_url": "https://github.com/JDA-Worldwide/jda-content-intake-dist/releases/download/v1.1.0/jda-content-intake-1.1.0.zip",
+  "download_url": "https://github.com/JDA-Worldwide/jda-content-intake-dist/releases/download/v1.2.0/jda-content-intake-1.2.0.zip",
   "homepage": "https://github.com/JDA-Worldwide/jda-content-intake-dist",
   "sections": {
     "description": "Editorial content intake workspace for structured writing, review, and approval before handoff. Updates come from this public artifact feed; source is private.",
-    "changelog": "## [1.1.0] - 2026-12-11\n\n### Added\n\n- Public auto-update channel via [`jda-content-intake-dist`](https://github.com/JDA-Worldwide/jda-content-intake-dist) (`update.json` + release zips). Source remains private.\n- In-plugin updater (`JDA_CI_Updater`) wired to Dashboard \u2192 Updates (not wordpress.org).\n- `Update URI` plugin header so core never treats this slug as a wordpress.org plugin.\n- Optional `JDA_CI_UPDATE_KEY` / `jda_ci_update_key` seam for a future per-site download gate (unused by the public feed today).\n- Tag-triggered GitHub Actions release workflow and `bin/publish-dist.sh`.\n- `RELEASING.md` operator guide."
+    "changelog": "## [1.2.0] - 2026-12-11\n\n### Added\n\n- Clipboard handoff format optimized for pasting approved copy into the FSE block editor (no provenance noise).\n- Optional per-page export filter (`export_page_key` in admin; `--page=` in WP-CLI).\n- Updater regression coverage against the public metadata shape and optional update-key Bearer seam."
   }
 }
