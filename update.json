@@ -1,14 +1,14 @@
 {
   "name": "JDA Content Intake",
   "slug": "jda-content-intake",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "requires": "6.4",
   "requires_php": "8.2",
   "tested": "6.7",
-  "download_url": "https://github.com/JDA-Worldwide/jda-content-intake-dist/releases/download/v1.2.0/jda-content-intake-1.2.0.zip",
+  "download_url": "https://github.com/JDA-Worldwide/jda-content-intake-dist/releases/download/v1.2.1/jda-content-intake-1.2.1.zip",
   "homepage": "https://github.com/JDA-Worldwide/jda-content-intake-dist",
   "sections": {
     "description": "Editorial content intake workspace for structured writing, review, and approval before handoff. Updates come from this public artifact feed; source is private.",
-    "changelog": "## [1.2.0] - 2026-12-11\n\n### Added\n\n- Clipboard handoff format optimized for pasting approved copy into the FSE block editor (no provenance noise).\n- Optional per-page export filter (`export_page_key` in admin; `--page=` in WP-CLI).\n- Updater regression coverage against the public metadata shape and optional update-key Bearer seam."
+    "changelog": "## [1.2.1] - 2026-12-11\n\n### Fixed\n\n- Point the in-plugin updater at `releases/latest/download/update.json` (and attach that asset on each release) so sites are not stuck on a stale `raw.githubusercontent.com` copy of `main`."
   }
 }
